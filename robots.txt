@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wickliffo.github.io/sitemap.xml
